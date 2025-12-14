@@ -1,0 +1,12 @@
+# Entorno virtual de Python
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos temporales del sistema
+.DS_Store
+
+# Archivos de entorno/sensibles
+.env
+*.env
